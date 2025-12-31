@@ -109,32 +109,32 @@ export default function Home() {
       </section>
 
       {/* Featured CTA */}
-      {/* <section className="py-24 bg-primary text-primary-foreground relative overflow-hidden"> */}
-      {/*   <div className="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div> */}
-      {/*   <div className="container mx-auto px-4 md:px-6 relative z-10 flex flex-col md:flex-row items-center justify-between gap-12"> */}
-      {/*     <div className="max-w-xl space-y-6"> */}
-      {/*       <h2 className="font-display text-4xl md:text-5xl font-bold text-white"> */}
-      {/*         Try Our Signature <span className="text-accent">Nitro Cold Brew</span> */}
-      {/*       </h2> */}
-      {/*       <p className="text-primary-foreground/80 text-lg font-serif leading-relaxed"> */}
-      {/*         Steeped for 24 hours and infused with nitrogen for a creamy, stout-like texture without the bitterness. It's the perfect pick-me-up. */}
-      {/*       </p> */}
-      {/*       <Link href="/products"> */}
-      {/*         <Button size="lg" className="rounded-full px-8 bg-white text-primary hover:bg-gray-100 font-semibold mt-4"> */}
-      {/*           Explore The Menu <ArrowRight className="ml-2 w-4 h-4" /> */}
-      {/*         </Button> */}
-      {/*       </Link> */}
-      {/*     </div> */}
-      {/*     <div className="relative"> */}
-      {/*       {/* Nitro cold brew glass */} */}
-      {/*       <img  */}
-      {/*         src="https://pixabay.com/get/g8c9bc30b7082d3f41b72ed99d5dd2b30add59d00ffca9c46f71ecbbaf8aa3d5d5d90fc2f612b9fea1f44e7e7c5818ea8d4712e8ff0c3b766c068c265d206b1d1_1280.jpg" */}
-      {/*         alt="Nitro Cold Brew" */}
-      {/*         className="rounded-2xl shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500 border-4 border-white/10 w-full max-w-sm mx-auto" */}
-      {/*       /> */}
-      {/*     </div> */}
-      {/*   </div> */}
-      {/* </section> */}
+      <section className="py-24 bg-primary text-primary-foreground relative overflow-hidden">
+        <div className="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+        <div className="container mx-auto px-4 md:px-6 relative z-10 flex flex-col md:flex-row items-center justify-between gap-12">
+          <div className="max-w-xl space-y-6">
+            <h2 className="font-display text-4xl md:text-5xl font-bold text-white">
+              Try Our Signature <span className="text-accent">Nitro Cold Brew</span>
+            </h2>
+            <p className="text-primary-foreground/80 text-lg font-serif leading-relaxed">
+              Steeped for 24 hours and infused with nitrogen for a creamy, stout-like texture without the bitterness. It's the perfect pick-me-up.
+            </p>
+            <Link href="/products">
+              <Button size="lg" className="rounded-full px-8 bg-white text-primary hover:bg-gray-100 font-semibold mt-4">
+                Explore The Menu <ArrowRight className="ml-2 w-4 h-4" />
+              </Button>
+            </Link>
+          </div>
+          <div className="relative">
+            {/* Nitro cold brew glass */}
+            <img 
+              src="https://pixabay.com/get/g8c9bc30b7082d3f41b72ed99d5dd2b30add59d00ffca9c46f71ecbbaf8aa3d5d5d90fc2f612b9fea1f44e7e7c5818ea8d4712e8ff0c3b766c068c265d206b1d1_1280.jpg"
+              alt="Nitro Cold Brew"
+              className="rounded-2xl shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500 border-4 border-white/10 w-full max-w-sm mx-auto"
+            />
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
