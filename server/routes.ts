@@ -32,35 +32,35 @@ export async function seedDatabase() {
         name: "Classic Espresso",
         description: "Rich and bold, our signature espresso shot.",
         price: 350,
-        imageUrl: "https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=800&q=80",
+        imageUrl: "https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&q=80&w=800",
         category: "coffee"
       },
       {
         name: "Cafe Latte",
         description: "Espresso with steamed milk and a light layer of foam.",
         price: 450,
-        imageUrl: "https://images.unsplash.com/photo-1570968992194-795693260295?w=800&q=80",
+        imageUrl: "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&q=80&w=800",
         category: "coffee"
       },
       {
         name: "Americano",
         description: "Espresso diluted with hot water for a smooth taste.",
         price: 300,
-        imageUrl: "https://images.unsplash.com/photo-1551030173-122faddeb8ac?w=800&q=80",
+        imageUrl: "https://images.unsplash.com/photo-1551030173-122faddeb8ac?auto=format&fit=crop&q=80&w=800",
         category: "coffee"
       },
       {
         name: "Cappuccino",
         description: "Espresso with equal parts steamed milk and foam.",
         price: 450,
-        imageUrl: "https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=800&q=80",
+        imageUrl: "https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&q=80&w=800",
         category: "coffee"
       },
       {
         name: "Mocha",
         description: "Espresso with chocolate and steamed milk.",
         price: 500,
-        imageUrl: "https://images.unsplash.com/photo-1596078061225-b873a0a38779?w=800&q=80",
+        imageUrl: "https://images.unsplash.com/photo-1596078061225-b873a0a38779?auto=format&fit=crop&q=80&w=800",
         category: "coffee"
       }
     ];

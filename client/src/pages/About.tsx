@@ -1,3 +1,4 @@
+import sourcingImg from "@assets/stock_images/coffee_beans_hands,__954278da.jpg";
 import { motion } from "framer-motion";
 
 export default function About() {
@@ -8,7 +9,7 @@ export default function About() {
         <div className="absolute inset-0 z-0">
           {/* Coffee beans roasting dark */}
           <img
-            src="https://pixabay.com/get/ga3c9c5ac89cec055f46a058db60debe915ab2031a2e92e32bd1281e343cea402ce7bf76aed07d186f118ad7aedb1b4131bac53185bebf58d4623310ca566c14c_1280.jpg"
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=1280"
             alt="Coffee beans close up"
             className="w-full h-full object-cover"
           />
@@ -47,7 +48,7 @@ export default function About() {
           <div className="relative h-full min-h-[400px] rounded-2xl overflow-hidden shadow-lg">
              {/* Barista pouring latte art */}
             <img 
-              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=1000" 
+              src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&q=80&w=1000" 
               alt="Barista crafting coffee" 
               className="absolute inset-0 w-full h-full object-cover"
             />
@@ -67,12 +68,12 @@ export default function About() {
               {
                 title: "Sourcing",
                 desc: "We work directly with farmers to ensure fair wages and sustainable practices. Every bean has a story.",
-                img: "https://images.unsplash.com/photo-1611162458324-a929a990a353?auto=format&fit=crop&q=80&w=600"
+                img: sourcingImg
               },
               {
                 title: "Roasting",
                 desc: "Our master roaster carefully profiles each batch to highlight the unique characteristics of the origin.",
-                img: "https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?auto=format&fit=crop&q=80&w=600"
+                img: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=600"
               },
               {
                 title: "Brewing",
