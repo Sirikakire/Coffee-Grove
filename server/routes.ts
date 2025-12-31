@@ -46,7 +46,7 @@ export async function seedDatabase() {
         name: "Americano",
         description: "Espresso diluted with hot water for a smooth taste.",
         price: 300,
-        imageUrl: "https://images.unsplash.com/photo-1551030173-122faddeb8ac?auto=format&fit=crop&q=80&w=800",
+        imageUrl: "/assets/stock_images/professional_photo_o_4430fcf2.jpg",
         category: "coffee"
       },
       {
@@ -60,7 +60,7 @@ export async function seedDatabase() {
         name: "Mocha",
         description: "Espresso with chocolate and steamed milk.",
         price: 500,
-        imageUrl: "https://images.unsplash.com/photo-1596078061225-b873a0a38779?auto=format&fit=crop&q=80&w=800",
+        imageUrl: "/assets/stock_images/professional_photo_o_1daa9862.jpg",
         category: "coffee"
       }
     ];
